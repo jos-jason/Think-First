@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Think First</string>
+    <string name="service_summary">Notices when you open an app you chose, and offers a pause</string>
+    <string name="service_description">Think First uses this to know which app has just come to the front, so it can offer a pause before the ones you chose.\n\nIt cannot read what is on your screen or what you type, and it has no internet access.</string>
+</resources>

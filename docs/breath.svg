@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" fill="#2CC9C0" fill-opacity=".2" role="img" aria-label="Turquoise layers opening and closing like a breath">
+  <circle cx="140" cy="140" r="130.0"><animate attributeName="r" values="48.1;130.0;48.1" keyTimes="0;0.4;1" dur="10s" calcMode="spline" keySplines=".37 0 .63 1;.37 0 .63 1" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="140" r="114.4"><animate attributeName="r" values="46.8;114.4;46.8" keyTimes="0;0.4;1" dur="10s" calcMode="spline" keySplines=".37 0 .63 1;.37 0 .63 1" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="140" r="98.8"><animate attributeName="r" values="45.5;98.8;45.5" keyTimes="0;0.4;1" dur="10s" calcMode="spline" keySplines=".37 0 .63 1;.37 0 .63 1" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="140" r="83.2"><animate attributeName="r" values="44.2;83.2;44.2" keyTimes="0;0.4;1" dur="10s" calcMode="spline" keySplines=".37 0 .63 1;.37 0 .63 1" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="140" r="67.6"><animate attributeName="r" values="42.9;67.6;42.9" keyTimes="0;0.4;1" dur="10s" calcMode="spline" keySplines=".37 0 .63 1;.37 0 .63 1" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="140" r="52.0"><animate attributeName="r" values="41.6;52.0;41.6" keyTimes="0;0.4;1" dur="10s" calcMode="spline" keySplines=".37 0 .63 1;.37 0 .63 1" repeatCount="indefinite"/></circle>
+</svg>
