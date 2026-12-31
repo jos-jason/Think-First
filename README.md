@@ -8,6 +8,7 @@
 
 [![Build](https://github.com/jos-jason/Think-First/actions/workflows/build.yml/badge.svg)](https://github.com/jos-jason/Think-First/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2CC9C0)](LICENSE)
+[![Download](https://img.shields.io/github/v/release/jos-jason/Think-First?label=download&color=2CC9C0)](https://github.com/jos-jason/Think-First/releases/latest)
 ![Android 12+](https://img.shields.io/badge/Android-12%2B-2CC9C0)
 ![No internet permission](https://img.shields.io/badge/internet%20permission-none-2CC9C0)
 
@@ -46,19 +47,12 @@ It's a pause, not a wall. You can always go on, and every setting changes at onc
 
 ## Install
 
-There's no ready-made download yet, so you build it yourself. You need JDK 17, the Android SDK, and a phone with USB debugging on.
+1. On your phone, download **Think-First.apk** from the [latest release](https://github.com/jos-jason/Think-First/releases/latest) and open it. Android may ask you to allow installs from your browser.
+2. Open Think First and tap **Open accessibility settings**.
+3. Turn Think First on. If Android calls it a restricted setting, open App info, tap the three dots, choose **Allow restricted settings**, and try again.
+4. Under **Pause before**, choose your apps.
 
-```bash
-git clone https://github.com/jos-jason/Think-First.git
-cd Think-First
-./gradlew installDebug
-```
-
-Then, on the phone:
-
-1. Open Think First and tap **Open accessibility settings**.
-2. Turn Think First on. If Android calls it a restricted setting, open App info, tap the three dots, choose **Allow restricted settings**, and try again.
-3. Under **Pause before**, choose your apps.
+It needs Android 12 or later. Think First can't go online, so it can't tell you about updates; check the releases page now and then.
 
 ## Good to know
 
@@ -79,6 +73,14 @@ Kotlin and Jetpack Compose, in a handful of small files.
 | [`PauseActivity`](app/src/main/kotlin/dev/jj/thinkfirst/PauseActivity.kt) | The breath, the check-in and the choice |
 | [`MainActivity`](app/src/main/kotlin/dev/jj/thinkfirst/MainActivity.kt) | Settings, and what you've noticed |
 | [`Store`](app/src/main/kotlin/dev/jj/thinkfirst/Store.kt) | Keeps settings and check-ins on the phone |
+
+To build it yourself you need JDK 17, the Android SDK, and a phone with USB debugging on:
+
+```bash
+git clone https://github.com/jos-jason/Think-First.git
+cd Think-First
+./gradlew installDebug
+```
 
 Run the tests with `./gradlew testDebugUnitTest`.
 
