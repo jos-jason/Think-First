@@ -13,11 +13,11 @@
 
 <br>
 
-<img src="docs/breath.png" width="240" alt="The pause: turquoise circles on white, with the words Breathe out">
+<img src="docs/breath.png" width="30%" alt="The pause: turquoise circles on white, with the words Breathe out">
 &nbsp;&nbsp;
-<img src="docs/check-in.png" width="240" alt="The check-in: How do you feel right now? Then leave, or stay for 5, 7 or 10 minutes">
+<img src="docs/check-in.png" width="30%" alt="The check-in: How do you feel right now? Then leave, or stay for 5, 7 or 10 minutes">
 &nbsp;&nbsp;
-<img src="docs/settings.png" width="240" alt="Settings: breaths, usual minutes and the apps to pause before">
+<img src="docs/settings.png" width="30%" alt="Settings: breaths, usual minutes and the apps to pause before">
 
 </div>
 
